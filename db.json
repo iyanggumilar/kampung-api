@@ -1,0 +1,54 @@
+{
+  "kampung": [
+    {
+      "id": 1,
+      "nama": "Desa Kanekes (Baduy)",
+      "jenis": "Adat",
+      "deskripsi": "Kampung adat Baduy Dalam dan Baduy Luar yang menjunjung tinggi adat istiadat dan hidup tanpa teknologi modern.",
+      "latitude": -6.5411,
+      "longitude": 106.2928,
+      "story_map_url": "https://arcg.is/1z04H41",
+      "video_tur": "fUjIC4VbB8Q"
+    },
+    {
+      "id": 2,
+      "nama": "Kampung Adat Cisungsang",
+      "jenis": "Adat",
+      "deskripsi": "Kampung adat kasepuhan yang masih merayakan Seren Taun dan menjaga tradisi Sunda Buhun.",
+      "latitude": -6.6956,
+      "longitude": 106.4675,
+      "story_map_url": "https://arcg.is/1z04H41",
+      "video_tur": "kXYiU_JCYtU"
+    },
+    {
+      "id": 3,
+      "nama": "Kampung Ciherang",
+      "jenis": "Adat",
+      "deskripsi": "Kampung adat dengan tradisi upacara Seren Taun, seni Dogdog Lojor, dan situs megalitik Parigi.",
+      "latitude": -6.7412,
+      "longitude": 106.4629,
+      "story_map_url": "https://storymaps.arcgis.com/stories/ciherang456",
+      "video_tur": "QJO3ROT-A4E"
+    },
+    {
+      "id": 4,
+      "nama": "Kampung Citorek (Cibedug)",
+      "jenis": "Adat",
+      "deskripsi": "Kampung adat yang menjaga kearifan lokal dan aktif dalam upacara budaya seperti Seren Taun.",
+      "latitude": -6.6751,
+      "longitude": 106.3138,
+      "story_map_url": "https://storymaps.arcgis.com/stories/citorek789",
+      "video_tur": "eVTXPUF4Oz4"
+    },
+    {
+      "id": 5,
+      "nama": "Desa Muara Binuangeun",
+      "jenis": "Nelayan",
+      "deskripsi": "Kampung nelayan yang ditetapkan sebagai Kampung Nelayan Maju dengan peran penting dalam ekonomi pesisir.",
+      "latitude": -6.9333,
+      "longitude": 105.9333,
+      "story_map_url": "https://storymaps.arcgis.com/stories/muarabinuangeun123",
+      "video_tur": "RgKAFK5djSk"
+    }
+  ]
+}
